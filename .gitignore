@@ -361,3 +361,21 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/.plastic
+/.vsconfig
+/Assembly-CSharp.csproj
+/FixIntMath.csproj
+/ignore.conf
+/Library
+/ProjectSettings
+/Unity_study_progress_FixInt.sln
+/UserSettings
+/UserSettings/EditorUserSettings.asset
+/UserSettings/Layouts
+/UserSettings/Layouts/default-6000.dwlt
+/UserSettings/Search.settings
+/Assets/DefaultVolumeProfile.asset
+/Assets/InputSystem_Actions.inputactions
+/Assets/Scenes
+/Assets/Settings
+/Assets/UniversalRenderPipelineGlobalSettings.asset
